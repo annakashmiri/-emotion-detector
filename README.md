@@ -44,6 +44,10 @@ git clone https://github.com/annakashmiri/-emotion-detector.git
 cd -emotion-detector
 - install dependencies:
 pip install tensorflow-macos tensorflow-metal opencv-python numpy matplotlib
+run these : 
+*cd ~/Desktop/emotion-detecto
+source venv/bin/activate
+python3 -u detect.py*
 - if you're not on a mac:
 pip install tensorflow opencv-python numpy matplotlib
 - download the FER-2013 dataset from kaggle and put it in a data/ folder, then train:
