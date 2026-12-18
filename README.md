@@ -2,7 +2,7 @@
 
 real-time facial emotion detection using deep learning. built this in my journalism class 
 (yeah journalism) while my teacher was looking at the code she was lowkey completely lost lmao. 
-she was lowkey impressed tho so we move 💀
+she was  impressed tho so we move 💀
 
 my laptop was COOKED. like genuinely about to combust. the fan was going insane the whole 
 time it was training, i was just sitting there in class pretending everything was normal 
